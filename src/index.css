@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-wc-bg: #0b2621;
+  --color-wc-red: #9e1b22;
+  --color-wc-dark-red: #6d1016;
+  --color-wc-green: #156d47;
+  --color-wc-gold: #cba052;
+  --color-wc-text-gold: #f2ce7f;
+  --color-wc-btn: #a4212a;
+}
+
+body {
+  background-color: var(--color-wc-bg);
+  color: white;
+  background-image: 
+    linear-gradient(30deg, rgba(0, 0, 0, 0.15) 12%, transparent 12.5%, transparent 87%, rgba(0, 0, 0, 0.15) 87.5%, rgba(0, 0, 0, 0.15)),
+    linear-gradient(150deg, rgba(0, 0, 0, 0.15) 12%, transparent 12.5%, transparent 87%, rgba(0, 0, 0, 0.15) 87.5%, rgba(0, 0, 0, 0.15)),
+    linear-gradient(30deg, rgba(0, 0, 0, 0.15) 12%, transparent 12.5%, transparent 87%, rgba(0, 0, 0, 0.15) 87.5%, rgba(0, 0, 0, 0.15)),
+    linear-gradient(150deg, rgba(0, 0, 0, 0.15) 12%, transparent 12.5%, transparent 87%, rgba(0, 0, 0, 0.15) 87.5%, rgba(0, 0, 0, 0.15)),
+    linear-gradient(60deg, rgba(0, 0, 0, 0.15) 25%, transparent 25.5%, transparent 75%, rgba(0, 0, 0, 0.15) 75%, rgba(0, 0, 0, 0.15)),
+    linear-gradient(60deg, rgba(0, 0, 0, 0.15) 25%, transparent 25.5%, transparent 75%, rgba(0, 0, 0, 0.15) 75%, rgba(0, 0, 0, 0.15));
+  background-size: 80px 140px;
+  background-position: 0 0, 0 0, 40px 70px, 40px 70px, 0 0, 40px 70px;
+}
+
+.group-header-pattern::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 40px;
+  background-image: radial-gradient(var(--color-wc-gold) 1px, transparent 1px);
+  background-size: 4px 4px;
+  opacity: 0.3;
+}
+
+.qualify-top2::after { content:''; position:absolute; right:0; top:0; height:100%; width:4px; background-color:#2ea043; }
+.qualify-best3::after { content:''; position:absolute; right:0; top:0; height:100%; width:4px; background-color:#3182ce; }
